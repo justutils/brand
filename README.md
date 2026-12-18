@@ -4,6 +4,7 @@ Logos and artwork for the [justutils](https://github.com/justutils) tools.
 
 | Tool | Logo | Folder |
 |---|---|---|
+| Justutils | <img src="justutils/logo.png" width="160" alt="Justutils"> | [`justutils/`](justutils/) |
 | Forktail | <img src="forktail/forktail.png" width="160" alt="Forktail"> | [`forktail/`](forktail/) |
 
 ## Layout
@@ -11,6 +12,7 @@ Logos and artwork for the [justutils](https://github.com/justutils) tools.
 One folder per tool, named like its repository. A tool moving to the organization adds its folder here and a row in the table above.
 
 - `forktail/`: the logo and, in `mascotte/volpe/`, the fox mascot with its poses.
+- `justutils/`: the organization logo in SVG and PNG formats, plus the optional animated GIF.
 
 ## License
 

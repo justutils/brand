@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Justutils logo</title>
+  <desc id="desc">The characters j and colon followed by a mint terminal underscore cursor on a dark background.</desc>
+  <rect width="500" height="500" rx="115" fill="#121923"/>
+  <text x="137.5" y="330" text-anchor="middle"
+        font-family="DejaVu Sans Mono, monospace" font-size="235" font-weight="800"
+        fill="#F4F1EA">j</text>
+  <text x="245" y="330" text-anchor="middle"
+        font-family="DejaVu Sans Mono, monospace" font-size="235" font-weight="800"
+        fill="#F4F1EA">:</text>
+  <rect x="332.5" y="315" width="100" height="25" rx="5" fill="#45E0B7"/>
+</svg>
