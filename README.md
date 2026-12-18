@@ -1,10 +1,10 @@
-# justutils brand assets
+# just:utils brand assets
 
-Logos and artwork for the [justutils](https://github.com/justutils) tools.
+Logos and artwork for the [just:utils](https://github.com/justutils) tools.
 
 | Tool | Logo | Folder |
 |---|---|---|
-| Justutils | <img src="justutils/logo.png" width="160" alt="Justutils"> | [`justutils/`](justutils/) |
+| just:utils | <img src="justutils/logo.png" width="160" alt="just:utils"> | [`justutils/`](justutils/) |
 | Forktail | <img src="forktail/forktail.png" width="160" alt="Forktail"> | [`forktail/`](forktail/) |
 
 ## Layout
@@ -22,6 +22,6 @@ You may share them, unmodified, for any purpose, including commercial, with attr
 
 ## Names
 
-"justutils", the names of its tools and the artwork identify these projects. The CC license does not grant any trademark rights. Forks and derivative products must not use these names or logos in a way that suggests they are the official project.
+"just:utils", the names of its tools and the artwork identify these projects. The CC license does not grant any trademark rights. Forks and derivative products must not use these names or logos in a way that suggests they are the official project.
 
 The code of each tool is licensed separately, in its own repository. This license applies only to the files here.
