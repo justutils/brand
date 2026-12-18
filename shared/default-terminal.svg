@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Default terminal icon</title>
+  <desc id="desc">A dark terminal window with a cream prompt and a mint underscore cursor.</desc>
+  <rect width="500" height="500" rx="115" fill="#121923"/>
+  <path d="M0 145H500" stroke="#2B3644" stroke-width="18"/>
+  <circle cx="86" cy="78" r="16" fill="#F4F1EA" opacity="0.45"/>
+  <circle cx="137" cy="78" r="16" fill="#F4F1EA" opacity="0.45"/>
+  <circle cx="188" cy="78" r="16" fill="#F4F1EA" opacity="0.45"/>
+  <path d="M102 222L196 300L102 378" fill="none" stroke="#F4F1EA" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="242" y="355" width="132" height="26" rx="6" fill="#45E0B7"/>
+</svg>

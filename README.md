@@ -13,6 +13,7 @@ One folder per tool, named like its repository. A tool moving to the organizatio
 
 - `forktail/`: the logo and, in `mascotte/volpe/`, the fox mascot with its poses.
 - `justutils/`: the organization logo in SVG and PNG formats, plus the optional animated GIF.
+- `shared/`: reusable artwork, including the default terminal icon for tools without a dedicated logo.
 
 ## License
 
